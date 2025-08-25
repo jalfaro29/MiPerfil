@@ -1,0 +1,45 @@
+.agenda{
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+    gap: 1rem;
+}
+.material-icons {
+  font-size: 20px;
+  vertical-align: middle;
+  color: red;
+}
+
+/* Contenedor para input + icono */
+.search-container {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Input estilizado */
+.search-container input {
+  width: 100%;
+  padding: 10px 40px 10px 16px; /* espacio para el icono a la derecha */
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+/* Estilo en foco */
+.search-container input:focus {
+  border-color: #1976d2;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.2);
+}
+
+/* Icono de lupa */
+.search-container .material-icons {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  pointer-events: none; /* no bloquea clics en el input */
+}
